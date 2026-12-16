@@ -38,4 +38,4 @@ This site is my public engineering notebook, where I share notes and write-ups. 
 
 If you want to discuss systems security, compare lab notes, or share feedback on a post, feel free to reach out:
 
-- **LinkedIn:** [linkedin.com/in/amnay-yakoubi](https://www.linkedin.com/in/amnay-yakoubi)
+- **LinkedIn:** [linkedin.com/in/amnay-yakoubi](https://www.linkedin.com/in/amnayyakoubi)
