@@ -5,7 +5,7 @@ permalink: /about/
 
 ---
 
-Hi, I'm Amnay, a fourth-year engineering student majoring Intelligent Networks and Cybersecurity.
+Hi, I'm Amnay, a fourth-year engineering student majoring in Intelligent Networks and Cybersecurity.
 
 I learn best by taking systems apart and tracing them down to their underlying primitive principles. Rather than treating security tools as black boxes or memorizing commands, I want to see what actually happens at the packet, syscall, or protocol level, and how changing one piece of a system affects everything connected to it.
 
