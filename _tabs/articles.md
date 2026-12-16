@@ -2,7 +2,7 @@
 layout: page
 title: Articles
 icon: fas fa-newspaper
-order: 2
+order: 3
 ---
 
 {% assign standalone_articles = site.posts | where: "article", true %}

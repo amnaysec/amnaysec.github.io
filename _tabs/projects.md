@@ -13,7 +13,7 @@ An overview of my technical projects and hands-on work.
 </p>
 
 {% if grouped_projects.size == 0 %}
-  <p>Aucun projet documenté pour le moment.</p>
+  <p>No projects documented yet.</p>
 {% else %}
   <div id="projects-list" class="mt-4">
     {% for project in grouped_projects %}
@@ -23,7 +23,8 @@ An overview of my technical projects and hands-on work.
             <i class="fas fa-folder-open mr-2"></i>{{ project.name }}
           </h2>
           <ul class="list-group list-group-flush">
-            {% for post in project.items %}
+            {% assign sorted_posts = project.items | sort: "date" %}
+            {% for post in sorted_posts %}
               <li class="list-group-item bg-transparent pl-0 pr-0">
                 <a href="{{ post.url | relative_url }}" class="font-weight-bold text-decoration-none">
                   {{ post.title }}
