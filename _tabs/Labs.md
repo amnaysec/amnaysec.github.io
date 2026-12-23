@@ -23,8 +23,7 @@ Hands-on engineering labs, security configurations, and practical implementation
             <i class="fas fa-terminal mr-2"></i>{{ lab.name }}
           </h2>
           <ul class="list-group list-group-flush">
-            {% assign sorted_posts = lab.items | sort: "date" %}
-            {% for post in sorted_posts %}
+            {% for post in lab.items %}
               <li class="list-group-item bg-transparent pl-0 pr-0">
                 <a href="{{ post.url | relative_url }}" class="font-weight-bold text-decoration-none">
                   {{ post.title }}
