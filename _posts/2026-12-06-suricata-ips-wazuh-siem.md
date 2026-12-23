@@ -1,6 +1,7 @@
 ---
 title: "From IDS to IPS: Suricata Inline Blocking with a Wazuh SIEM/HIDS Backend"
 date: 2026-12-06 21:00:00 +0100
+mermaid: true
 lab: "Network Security"
 categories: [Labs, Network Security]
 tags: [suricata, ips, wazuh, siem, hids, nfqueue, iptables, docker]
